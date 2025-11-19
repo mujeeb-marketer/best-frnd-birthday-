@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Surprise Drop • Bestie Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="experience theme-dark">
+  <div class="petal-field" data-petal-field></div>
+  <div class="floating-hearts" data-hearts></div>
+  <div class="tap-heart-layer" data-tap-heart-layer></div>
+
+  <main class="experience-shell">
+    <div class="halo-backdrop"></div>
+    <header class="crest">
+      <span>Only for my best friend</span>
+      <p class="crest-title">Birthday surprise • 2025</p>
+    </header>
+
+    <div class="step-stack" data-step-stack>
+      <section class="experience-panel is-active" data-step="0">
+        <p class="eyebrow">Pocket-size celebration</p>
+        <h1>You + Me + Tonight</h1>
+        <p class="lead">
+          No scrolling, no noise—just one dreamy canvas for the two of us. Tap the CTA and let this luxe mini world unfold the things I love most about you.
+        </p>
+        <button class="btn-primary glow" data-step-cta>Tap to begin</button>
+      </section>
+
+      <section class="experience-panel" data-step="1">
+        <div class="orb-showcase">
+          <div class="orb orb-lg"></div>
+          <div class="orb orb-sm"></div>
+          <div class="sparkle-ring"></div>
+        </div>
+        <h2>Starlit Whisper</h2>
+        <p>
+          Your laugh? It melts whole constellations. Tonight the sky is on standby, waiting for you to blink so it can shimmer back.
+        </p>
+        <button class="btn-primary glow" data-step-cta>Take me deeper</button>
+      </section>
+
+      <section class="experience-panel" data-step="2">
+        <div class="gift-stack">
+          <div class="gift" data-gift>
+            <div class="gift-lid">
+              <span></span>
+            </div>
+            <div class="gift-body">
+              <span class="gift-ribbon vertical"></span>
+              <span class="gift-ribbon horizontal"></span>
+            </div>
+            <div class="gift-light"></div>
+          </div>
+          <p class="gift-hint">Tap the gift box to unlock kisses</p>
+        </div>
+        <button class="btn-primary glow" data-step-cta data-awaits-gift disabled>Reveal the finale</button>
+      </section>
+
+      <section class="experience-panel" data-step="3">
+        <div class="finale-card glass-card">
+          <p class="eyebrow">Sealed with hearts</p>
+          <h2>Best friend, forever vibe.</h2>
+          <p>
+            This kiss shower? That’s every wish I have for you—soft, loyal, unstoppable. Keep this tab, replay whenever you need my hug.
+          </p>
+          <div class="finale-cta">
+            <button class="btn-primary glow" data-replay>Replay magic</button>
+            <button class="btn-ghost" data-audio-btn>Play music</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="kiss-layer" data-kiss-layer></div>
+
+  <audio id="bg-audio" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/10/28/audio_a5538c8327.mp3?filename=romantic-piano-124841.mp3" type="audio/mpeg" />
+  </audio>
+  <button class="audio-toggle" data-audio-btn>Play Music</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

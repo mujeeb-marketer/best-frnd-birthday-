@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday | Countdown</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-light">
+  <div class="floating-hearts" data-hearts></div>
+
+  <!-- Navigation removed — use CTAs below -->
+
+  <main class="section countdown-section" data-scroll>
+    <p class="eyebrow">Almost there</p>
+    <h1>The Moment We Celebrate You</h1>
+    <p>Counting every heartbeat until the clock strikes your day.</p>
+
+    <div class="countdown" data-countdown data-target="2025-12-25T00:00:00">
+      <div class="time-block">
+        <span data-days>00</span>
+        <p>Days</p>
+      </div>
+      <div class="time-block">
+        <span data-hours>00</span>
+        <p>Hours</p>
+      </div>
+      <div class="time-block">
+        <span data-minutes>00</span>
+        <p>Minutes</p>
+      </div>
+      <div class="time-block">
+        <span data-seconds>00</span>
+        <p>Seconds</p>
+      </div>
+    </div>
+    <div class="countdown-note glass-card" data-scroll>
+      <p>When the timer hits zero, make a wish and open the surprise waiting just for you.</p>
+      <a class="btn-primary glow" href="surprise.html">Jump to the surprise</a>
+    </div>
+  </main>
+
+  <audio id="bg-audio" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/10/28/audio_a5538c8327.mp3?filename=romantic-piano-124841.mp3" type="audio/mpeg" />
+  </audio>
+  <button class="audio-toggle" data-audio-btn>Play Music</button>
+
+  <div class="section" style="text-align:center; margin:2rem 0 4rem;">
+    <a class="btn-ghost" href="index.html">Home</a>
+    <a class="btn-primary glow" href="memories.html" style="margin-left:0.8rem;">Memories</a>
+    <a class="btn-ghost" href="message.html" style="margin-left:0.8rem;">Message</a>
+    <a class="btn-primary glow" href="surprise.html" style="margin-left:0.8rem;">Surprise</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday | Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-dark surprise-page">
+  <div class="floating-hearts" data-hearts></div>
+  <canvas class="confetti-canvas" data-confetti></canvas>
+
+  <!-- Navigation removed — use CTAs below -->
+
+  <main class="section surprise-content" data-scroll>
+    <p class="eyebrow">Close your eyes...</p>
+    <h1>You Are My Forever</h1>
+    <p>Today, the universe pauses to celebrate the light that you are. You deserve galaxies of love, endless petals of joy, and a lifetime of magic. I promise to keep surprising you, loving you, and choosing you every single day.</p>
+
+    <div class="surprise-actions">
+      <button class="btn-primary glow" data-confetti-btn>Launch Confetti</button>
+      <button class="btn-ghost" data-audio-btn>Play Music</button>
+    </div>
+    <div class="surprise-note" data-scroll>
+      <p>Tip: tap the confetti more than once for extra bursts. Dance with me?</p>
+    </div>
+  </main>
+
+  <audio id="bg-audio" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/10/28/audio_a5538c8327.mp3?filename=romantic-piano-124841.mp3" type="audio/mpeg" />
+  </audio>
+  <button class="audio-toggle" data-audio-btn>Play Music</button>
+
+  <div class="section" style="text-align:center; margin:2rem 0 4rem;">
+    <a class="btn-ghost" href="index.html">Home</a>
+    <a class="btn-primary glow" href="memories.html" style="margin-left:0.8rem;">Memories</a>
+    <a class="btn-ghost" href="message.html" style="margin-left:0.8rem;">Message</a>
+    <a class="btn-primary glow" href="countdown.html" style="margin-left:0.8rem;">Countdown</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
